@@ -95,7 +95,7 @@ services:
       SIM_ADMIN_PASSWORD: ${SIM_ADMIN_PASSWORD:-Untangle@2026}
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     profiles: ["redis"]
     restart: unless-stopped
     command: ["redis-server", "--save", "", "--appendonly", "no"]
