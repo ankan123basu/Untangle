@@ -5,7 +5,7 @@
 #   Stage 2 (runtime): unprivileged nginx serving static files and proxying /api to the backend.
 
 # ---------- Stage 1: build ----------
-FROM node:26.13.1-alpine3.24 AS build
+FROM node:26.14.0-alpine3.24 AS build
 WORKDIR /app
 
 COPY package.json package-lock.json ./
